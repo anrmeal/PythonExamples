@@ -1,5 +1,8 @@
-include matplotlib.py
+
+Final = float(input('Enter final score \n'))
+Final = Final * .25
 
 
-print(hello, world)
 
+
+print(Final)

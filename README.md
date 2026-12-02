@@ -1,5 +1,4 @@
 README.md
 
 
-Hello world
-this is a python project
+this is a python project created by Anthony.
